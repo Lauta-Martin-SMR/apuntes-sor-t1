@@ -38,18 +38,29 @@ Montar dos Windows 11 en VirtualBox, uno que hará de servidor (W11-SRV) y otro 
 
 ### W11-SRV — `ipconfig /all`
 
+- **Dirección IPv4:** `192.168.100.4`
+    
+- **Puerta de enlace predeterminada:** `192.168.100.1`
+    
+- **Servidor DHCP:** 192.168.100.2
 
-![[Captura de pantalla 2026-12-03 200701.png]]
 ### W11-CLI — `ipconfig /all`
 
+- **Dirección IPv4:** `192.168.100.3`
+    
+- **Puerta de enlace predeterminada:** `192.168.100.1`
+    
+- **Servidor DHCP:** 192.168.100.2
 
-![[Captura de pantalla 2026-12-03 200627.png]]
 ### Ping en los dos sentidos
 
+INFORMACIÓN DE USUARIO ---------------------- Nombre de usuario SID ============================================= 
+w11-cli\b1-w11-cli S-1-5-21-2255985028-1487271859-1925956071-1001
 
-![[Captura de pantalla 2026-12-03 200612.png]]
 
-![[Captura de pantalla 2026-12-03 200743.png]]
+
+INFORMACIÓN DE USUARIO ---------------------- Nombre de usuario SID ============================================= 
+w11-srv\b1-w11-srv S-1-5-21-4124596648-245552202-1424160340-1001
 ## 🛠️ Qué he hecho
 
 1. Empecé la grabación con OBS enseñando el PDF de la práctica.
